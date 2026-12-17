@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "name": "Glass bottles",
+      "material": "glass",
+      "condition": "dirty",
+      "kg": 2.1
+    },
+    {
+      "name": "Old towels",
+      "material": "textile",
+      "condition": "clean",
+      "kg": 0.9
+    },
+    {
+      "name": "Paint cans",
+      "material": "chemical",
+      "condition": "broken",
+      "kg": 1.4
+    },
+    {
+      "name": "Banana peels",
+      "material": "organic",
+      "condition": "dirty",
+      "kg": 0.6
+    }
+  ]
+}
