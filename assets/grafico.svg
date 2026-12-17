@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-label="Kg per destination">
+<rect width="880" height="460" fill="#0b1206"/><text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#f2fbe4">ARA 1051 — Demo kg per destination</text>
+<text x="40" y="108" font-family="monospace" font-size="16" fill="#d9edbe">recycling</text><rect x="230" y="86" width="460.0" height="34" rx="9" fill="#b6f34c"/><text x="702.0" y="108" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">5.5 kg</text>
+<text x="40" y="166" font-family="monospace" font-size="16" fill="#d9edbe">compost</text><rect x="230" y="144" width="217.5" height="34" rx="9" fill="#4ade80"/><text x="459.5" y="166" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">2.6 kg</text>
+<text x="40" y="224" font-family="monospace" font-size="16" fill="#d9edbe">hazardous</text><rect x="230" y="202" width="117.1" height="34" rx="9" fill="#f59e0b"/><text x="359.1" y="224" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">1.4 kg</text>
+<text x="40" y="282" font-family="monospace" font-size="16" fill="#d9edbe">textile</text><rect x="230" y="260" width="58.5" height="34" rx="9" fill="#b6f34c"/><text x="300.5" y="282" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">0.7 kg</text>
+<text x="40" y="340" font-family="monospace" font-size="16" fill="#d9edbe">landfill</text><rect x="230" y="318" width="33.5" height="34" rx="9" fill="#ef4444"/><text x="275.5" y="340" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">0.4 kg</text>
+</svg>
